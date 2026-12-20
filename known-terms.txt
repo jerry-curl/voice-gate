@@ -1,0 +1,6 @@
+# Words the WORD check never flags. One per line, lowercase.
+# Add the trade terms, product names and place names you have to use.
+# Lines starting with # are ignored.
+dashboard
+walkthrough
+voicemail

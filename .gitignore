@@ -1,0 +1,5 @@
+# Your personal baseline holds your word counts. Keep it out of git.
+baseline/
+*.local.json
+__pycache__/
+*.pyc
