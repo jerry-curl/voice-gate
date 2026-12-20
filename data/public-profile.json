@@ -1,0 +1,245 @@
+{
+ "about": {
+  "what": "Aggregate structure-habit rates (per 1,000 words, 50th/90th/95th/99th percentile across documents). No text from any source is included.",
+  "license": "CC BY-SA 4.0. These numbers are derived from WikiText-103 and from the Stack Exchange data dump, both CC BY-SA, so this file carries the same license. See LICENSES-DATA.md.",
+  "sources": {
+   "wikitext_103": {
+    "dataset": "WikiText-103 raw v1, first training shard (Wikipedia Good and Featured articles as of 2016)",
+    "origin": "https://huggingface.co/datasets/Salesforce/wikitext",
+    "attribution": "Merity, Xiong, Bradbury and Socher (2016), Pointer Sentinel Mixture Models, arXiv:1609.07843. Text by Wikipedia contributors.",
+    "license": "CC BY-SA"
+   },
+   "stackexchange_pre2022": {
+    "dataset": "Stack Exchange data dump of 2022-10-05: Seasoned Advice (cooking), Writing (writers) and Personal Finance & Money (money). Questions and answers created before 2022-11-01, 40+ words, code, preformatted blocks and quotations removed; 20,000 texts per site read, 28,273 of 120 to 4,000 words measured.",
+    "origin": "https://archive.org/details/stackexchange_20221005",
+    "attribution": "Content from the Stack Exchange Network (https://stackexchange.com), by the users of cooking.stackexchange.com, writers.stackexchange.com and money.stackexchange.com. No post content is included here.",
+    "license": "CC BY-SA 3.0 (license.txt in the dump), with later posts under CC BY-SA 4.0"
+   }
+  },
+  "built_with": "python voice_gate.py build-public --source wikitext_103 wikitext-parquet PATH --limit 20000; python voice_gate.py build-public --merge --source stackexchange_pre2022 stackexchange-xml FOLDER_OF_POSTS_XML --limit 60000"
+ },
+ "sources": {
+  "wikitext_103": {
+   "docs": 11573,
+   "emdash": {
+    "p50": 0.0,
+    "p90": 2.1152829190904283,
+    "p95": 3.1088082901554404,
+    "p99": 6.021073758153538,
+    "share_with_any": 0.35003888360839885
+   },
+   "endash_spaced": {
+    "p50": 0.8223684210526315,
+    "p90": 6.182380216383308,
+    "p95": 9.874326750448834,
+    "p99": 19.736842105263158,
+    "share_with_any": 0.6549727814741207
+   },
+   "semicolon": {
+    "p50": 1.5822784810126582,
+    "p90": 5.299015897047691,
+    "p95": 7.00997573469938,
+    "p99": 11.335012594458439,
+    "share_with_any": 0.8023848613151301
+   },
+   "colon": {
+    "p50": 1.179245283018868,
+    "p90": 4.980630879911455,
+    "p95": 7.054673721340388,
+    "p99": 14.666666666666666,
+    "share_with_any": 0.7304933897865722
+   },
+   "paren": {
+    "p50": 6.153846153846154,
+    "p90": 18.050541516245488,
+    "p95": 22.535211267605632,
+    "p99": 33.7633818281636,
+    "share_with_any": 0.9663872807396526
+   },
+   "question": {
+    "p50": 0.0,
+    "p90": 0.45599635202918376,
+    "p95": 0.8278145695364238,
+    "p99": 2.2484541877459248,
+    "share_with_any": 0.1386848699559319
+   },
+   "transitions": {
+    "p50": 0.0,
+    "p90": 1.455604075691412,
+    "p95": 1.9893899204244032,
+    "p99": 3.4602076124567476,
+    "share_with_any": 0.4864771450790633
+   },
+   "contrast_pivot": {
+    "p50": 0.0,
+    "p90": 0.0,
+    "p95": 0.37835792659856227,
+    "p99": 0.8143322475570033,
+    "share_with_any": 0.07863129698436015
+   },
+   "triad": {
+    "p50": 3.6776997659645603,
+    "p90": 7.18849840255591,
+    "p95": 8.531157270029674,
+    "p99": 11.803588290840416,
+    "share_with_any": 0.950920245398773
+   },
+   "bullets": {
+    "p50": 0.0,
+    "p90": 0.0,
+    "p95": 0.0,
+    "p99": 0.0,
+    "share_with_any": 0.0010368962239695845
+   },
+   "bold": {
+    "p50": 0.0,
+    "p90": 0.0,
+    "p95": 0.0,
+    "p99": 0.0,
+    "share_with_any": 0.0
+   },
+   "however_start": {
+    "p50": 0.0,
+    "p90": 1.4492753623188406,
+    "p95": 1.953125,
+    "p99": 3.2537960954446854,
+    "share_with_any": 0.45718482675192257
+   },
+   "abstract_start": {
+    "p50": 0.0,
+    "p90": 0.0,
+    "p95": 0.0,
+    "p99": 0.7396449704142012,
+    "share_with_any": 0.04605547394798237
+   },
+   "exclaim": {
+    "p50": 0.0,
+    "p90": 0.6493506493506493,
+    "p95": 1.2642225031605563,
+    "p99": 4.1450777202072535,
+    "share_with_any": 0.16547135574181285
+   },
+   "kind": "wikitext-parquet"
+  },
+  "stackexchange_pre2022": {
+   "docs": 28273,
+   "emdash": {
+    "p50": 0.0,
+    "p90": 0.0,
+    "p95": 4.444444444444445,
+    "p99": 11.904761904761905,
+    "share_with_any": 0.07091571463940863
+   },
+   "endash_spaced": {
+    "p50": 0.0,
+    "p90": 0.0,
+    "p95": 0.0,
+    "p99": 3.4965034965034967,
+    "share_with_any": 0.0137940791567927
+   },
+   "semicolon": {
+    "p50": 0.0,
+    "p90": 4.8076923076923075,
+    "p95": 7.2202166064981945,
+    "p99": 14.234875444839858,
+    "share_with_any": 0.17281505323099777
+   },
+   "colon": {
+    "p50": 0.0,
+    "p90": 11.049723756906078,
+    "p95": 15.384615384615385,
+    "p99": 27.210884353741495,
+    "share_with_any": 0.46885721359601035
+   },
+   "paren": {
+    "p50": 6.578947368421052,
+    "p90": 19.09307875894988,
+    "p95": 23.80952380952381,
+    "p99": 36.29032258064516,
+    "share_with_any": 0.71241113429774
+   },
+   "question": {
+    "p50": 0.0,
+    "p90": 14.925373134328359,
+    "p95": 21.390374331550802,
+    "p99": 35.714285714285715,
+    "share_with_any": 0.40688996569164926
+   },
+   "transitions": {
+    "p50": 0.0,
+    "p90": 1.4450867052023122,
+    "p95": 4.504504504504505,
+    "p99": 7.751937984496124,
+    "share_with_any": 0.10448130725427086
+   },
+   "contrast_pivot": {
+    "p50": 0.0,
+    "p90": 0.0,
+    "p95": 0.0,
+    "p99": 4.716981132075472,
+    "share_with_any": 0.027694266614791498
+   },
+   "triad": {
+    "p50": 0.0,
+    "p90": 7.299270072992701,
+    "p95": 9.132420091324201,
+    "p99": 15.384615384615385,
+    "share_with_any": 0.37070703498036994
+   },
+   "bullets": {
+    "p50": 0.0,
+    "p90": 16.949152542372882,
+    "p95": 25.270758122743683,
+    "p99": 47.84688995215311,
+    "share_with_any": 0.22127117744844904
+   },
+   "bold": {
+    "p50": 0.0,
+    "p90": 0.0,
+    "p95": 0.0,
+    "p99": 0.0,
+    "share_with_any": 0.001025713578325611
+   },
+   "however_start": {
+    "p50": 0.0,
+    "p90": 1.7953321364452424,
+    "p95": 4.878048780487805,
+    "p99": 7.8125,
+    "share_with_any": 0.1069217981820111
+   },
+   "abstract_start": {
+    "p50": 0.0,
+    "p90": 0.0,
+    "p95": 0.0,
+    "p99": 1.8416206261510129,
+    "share_with_any": 0.011318218795317086
+   },
+   "exclaim": {
+    "p50": 0.0,
+    "p90": 3.4305317324185247,
+    "p95": 6.097560975609756,
+    "p99": 12.578616352201259,
+    "share_with_any": 0.13387330668835992
+   },
+   "kind": "stackexchange-xml",
+   "texts_read": 60000,
+   "created_before": "2022-11-01"
+  }
+ },
+ "rate_keys": [
+  "emdash",
+  "endash_spaced",
+  "semicolon",
+  "colon",
+  "paren",
+  "question",
+  "transitions",
+  "contrast_pivot",
+  "triad",
+  "bullets",
+  "bold",
+  "however_start",
+  "abstract_start",
+  "exclaim"
+ ]
+}
