@@ -1,0 +1,5 @@
+{
+  "pass_human.txt": {"voice": "business", "pass": true, "exit": 0},
+  "fail_ai.txt": {"voice": "business", "pass": false, "exit": 1, "must_flag": ["hard", "words"]},
+  "fail_structure.txt": {"voice": "business", "pass": false, "exit": 1, "must_flag": ["structure"], "must_not_flag": ["hard"]}
+}
